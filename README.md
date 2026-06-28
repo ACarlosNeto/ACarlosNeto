@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá, eu sou o Carlos 👋
 
-<!--
-**ACarlosNeto/ACarlosNeto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor com experiência em sistemas embarcados e desenvolvimento full-stack.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Software / Apps
+
+- **[Controle de Saúde](https://github.com/ACarlosNeto/controle-saude)** — Sistema full-stack de monitoramento de saúde com múltiplos pacientes, controle de acesso por papel (RBAC), auditoria completa e backups automatizados. `ASP.NET Core` `Firebase` `Firestore`
+
+## 🔧 Firmware
+
+- **[Nome do Projeto](#)** — Descrição curta. `STM32` `C embarcado`
+
+## 📱 Apps Mobile
+
+- **[Nome do Projeto](#)** — Descrição curta. `Tecnologia`
+
+---
+
+### 🛠️ Tecnologias que utilizo
+
+**Linguagens:** `C#` `C` `C++` `Python` `Assembly`
+
+**Embarcados / RTOS:** `FreeRTOS` `Zephyr RTOS` `Embedded Linux` `STM32`
+
+**Web / Backend:** `ASP.NET Core` `Firebase` `Git`
+
+**Cloud / DevOps:** `Azure` `GitHub Actions` `CI/CD`
