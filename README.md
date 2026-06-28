@@ -1,4 +1,4 @@
-# Olá, eu sou o Carlos 👋
+# Olá, eu sou o Adelino Carlos 👋
 
 Desenvolvedor com experiência em sistemas embarcados e desenvolvimento full-stack.
 
